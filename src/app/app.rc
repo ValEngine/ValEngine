@@ -1,0 +1,24 @@
+// Of the game and of what opens it. The first icon is the one Windows shows for the file.
+1 ICON "../../assets/logo.ico"
+
+// The name Windows shows in the properties of the file, in its warnings and in the Task Manager. The version is in play/version.txt.
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "ValEngine"
+            VALUE "ProductName", "ValEngine"
+            VALUE "LegalCopyright", "GNU GPL 3.0, github.com/koalabrezo/ValEngine"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
